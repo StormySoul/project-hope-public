@@ -27,5 +27,7 @@
 **Limitation:** the reports are bounded checks, not long-duration reliability, a complete security audit, or independent verification of physical devices. A CI build alone does not verify a deployment.  
 **Next step:** controlled repeated runs, longer monitoring and clear PASS/FAIL/NOT-VERIFIED classifications.
 
+A separate v0.7.1 source and CI audit confirms successful patch application and compilation (B05); it does not independently establish runtime improvement. See [build evidence](BUILD_EVIDENCE.md).
+
 ## Research principle
 A negative or inconclusive result is valuable. Each future public report should state device class and workload, baseline and intervention, measurement window, repeat count, raw-data availability, confounders, limitations and rollback decision. No private device logs or proprietary components are distributed here.
