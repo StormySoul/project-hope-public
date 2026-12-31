@@ -23,10 +23,14 @@ Detailed grant budgets and financial arrangements are supplied privately to pros
 |---|---|---|
 | B01–B03 | Three successful selected baseline/diagnostic CI build jobs | Build completion, not device reliability |
 | B04 | Successful HOPE v0.7.0 CI job; uploaded artifact metadata verified | Artifact presence verified, not binary inspection |
+| B05 | Successful HOPE v0.7.1 build; seven applied patches reviewed against pinned upstream | 17 distinct files touched; build evidence, not verified runtime fixes |
 | R01 | Research report records 10,567 identical file entries and 234 differences, with 17 firmware partitions identical | Offline comparison; incomplete metadata coverage |
 | R02 | Logged low-memory exits and unresolved network failure attribution | Hypotheses remain open |
 | R03 | Graphics-related stalls and controlled UI measurements recorded | Workload-dependent; not universal improvement |
 | R04 | v0.7-series deployment checks recorded | Bounded device observations; not independent replication |
+
+### HOPE v0.7.1 technical contribution audit
+The reviewed patch series covers memory reclaim, PCIe resource management, version identification, memory and swap tuning, compression-worker removal, CPU frequency control and camera heap management. Seven patch files contain 173 added and 140 removed lines across 20 diff entries in 17 distinct source files. These are cumulative patch-diff counts, not a whole-kernel comparison. The selected build completed successfully; runtime efficacy and individual patch authorship require further verification. See [build evidence](BUILD_EVIDENCE.md) and [upstream attribution](UPSTREAM_ATTRIBUTION.md).
 
 ## Attribution
 HOPE builds on the Linux kernel, Android ecosystem, upstream device kernel maintainers and their contributors. The maintainer modifies, integrates, tests and documents upstream-derived code; original upstream authorship is not claimed. See [Upstream attribution](UPSTREAM_ATTRIBUTION.md).
