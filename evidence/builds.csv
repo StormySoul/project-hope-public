@@ -1,0 +1,5 @@
+evidence_id,workflow_purpose,job_status,job_conclusion,artifact_metadata,verification_scope
+B01,HOPE v0.1 baseline kernel,completed,success,none returned,GitHub job metadata
+B02,HOPE v0.2 LineageOS baseline kernel,completed,success,none returned,GitHub job metadata
+B03,HOPE v0.1-D diagnostic kernel,completed,success,none returned,GitHub job metadata
+B04,HOPE v0.7.0 build (historical v0.5 unified-kernel workflow),completed,success,one non-expired artifact at review 30245712 bytes,GitHub run job and artifact metadata
